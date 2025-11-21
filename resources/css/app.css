@@ -1,3 +1,6 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* Tambahkan styling kustom jika diperlukan, tapi sebagian besar sudah ditangani oleh dark: utility class */
+/* .dark .custom-class { ... } */
